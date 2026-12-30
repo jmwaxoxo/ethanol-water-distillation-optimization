@@ -3,8 +3,6 @@
 **Joshua Mwashi** · Chemical Engineering, North Carolina State University · Class of 2028  
 December 2026 · Aspen Plus V12.1 · Independent engineering project
 
-> I developed this model using NC State’s academic Aspen access. Before making this repository public, I will review the university’s [Aspen licensing guidance](https://it.engr.ncsu.edu/get-software/engineering-software/aspen/) and obtain any required approval to share the simulation files, results and documentation.
-
 ## Project overview
 
 I built a steady-state ethanol–water distillation model to investigate how reflux ratio and feed location affect separation and energy demand. My goal was to reduce specific reboiler energy without dropping below my baseline ethanol purity and recovery of 81.0902%.
