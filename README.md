@@ -134,20 +134,13 @@ My baseline simulation converged without errors or warnings, and I checked its o
 - The optimized purity margin is small (0.0505 percentage points); I would next test a finer grid, tighter tolerances and robustness.
 - I would evaluate feed-temperature changes, pressure drop, tray efficiencies and utility economics before proposing industrial implementation.
 
-## Suggested repository structure (after authorization)
+## Technical Report
 
-```text
-ethanol-water-distillation/
-├── README.md
-├── docs/
-│   ├── Ethanol_Water_Distillation_Technical_Report.pdf
-│   └── Portfolio_Documentation.md
-└── simulations/
-    ├── Ethanol_Water_Distillation_Optimization.apw
-    └── Ethanol_Water_Distillation_Optimized.apw
-```
+I documented my simulation methodology, engineering
+calculations, sensitivity studies, and optimization
+results in my technical report.
 
-I keep my Aspen simulation files in university storage.
+[View Technical Report (PDF)](Ethanol%E2%80%93Water%20Distillation%20_%20Technical%20Report.pdf)
 
 ## Skills demonstrated
 
