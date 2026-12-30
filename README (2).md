@@ -147,7 +147,7 @@ ethanol-water-distillation/
     └── Ethanol_Water_Distillation_Optimized.apw
 ```
 
-I keep my Aspen simulation files in university storage. I will only include them in a public repository if the license permits sharing.
+I keep my Aspen simulation files in university storage.
 
 ## Skills demonstrated
 
